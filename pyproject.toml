@@ -11,21 +11,22 @@ description = "Terraform IBM Modules MCP"
 readme = "README.md"
 requires-python = ">= 3.11.0"
 dependencies = [
-    "cachetools==8.0.0",
+    "cachetools==8.0.5",
     "click==8.5.1",
-    "fastmcp==4.1.6",
+    "fastmcp==4.2.7",
     "freezegun==1.5.5",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "limits==5.8.0",
-    "packaging==26.3",
-    "pydantic==2.14.3",
-    "pyyaml==6.0.3",
+    "packaging==26.4",
+    "pydantic==2.14.4",
+    "pyyaml==6.0.4",
     "structlog==26.1.0",
     "tenacity==9.2.1",
-    "python-multipart==0.0.33",
+    "python-multipart==0.0.34",
     "lupa==2.8",
     "mcp==2.3.0",
-    "cryptography==50.0.2",
+    "cryptography==51.0.1",
+    "dnspython==2.9.2",
 ]
 
 [project.scripts]
@@ -35,11 +36,11 @@ tim-mcp = "tim_mcp.main:cli"
 dev = [
     "freezegun==1.5.5",
     "pytest==9.2.0",
-    "pytest-asyncio==1.4.1.post1",
+    "pytest-asyncio==1.5.0",
     "pytest-mock==3.17.0",
     "vcrpy==9.4.2",
-    "ruff==0.17.4",
-    "hypothesis==6.170.15",
+    "ruff==0.17.6",
+    "hypothesis==6.170.28",
 ]
 
 [tool.uv]
@@ -78,8 +79,8 @@ python_functions = "test_*"
 
 [dependency-groups]
 dev = [
-    "pytest-asyncio==1.4.1.post1",
-    "ruff==0.17.4",
+    "pytest-asyncio==1.5.0",
+    "ruff==0.17.6",
 ]
 
 [tool.hatch.build]
