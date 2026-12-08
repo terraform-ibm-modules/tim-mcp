@@ -26,6 +26,7 @@ dependencies = [
     "lupa==2.8",
     "mcp==2.3.0",
     "cryptography==51.0.1",
+    "dnspython==2.9.2",
 ]
 
 [project.scripts]
