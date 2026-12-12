@@ -13,7 +13,7 @@ requires-python = ">= 3.11.0"
 dependencies = [
     "cachetools==8.0.5",
     "click==8.5.1",
-    "fastmcp==4.2.7",
+    "fastmcp==4.2.9",
     "freezegun==1.5.5",
     "httpx==0.29.0",
     "limits==5.8.0",
@@ -39,8 +39,8 @@ dev = [
     "pytest-asyncio==1.5.0",
     "pytest-mock==3.17.0",
     "vcrpy==9.4.2",
-    "ruff==0.17.6",
-    "hypothesis==6.170.28",
+    "ruff==0.17.7",
+    "hypothesis==6.173.2",
 ]
 
 [tool.uv]
@@ -80,7 +80,7 @@ python_functions = "test_*"
 [dependency-groups]
 dev = [
     "pytest-asyncio==1.5.0",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 
 [tool.hatch.build]
