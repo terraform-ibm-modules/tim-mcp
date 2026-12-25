@@ -13,7 +13,7 @@ requires-python = ">= 3.11.0"
 dependencies = [
     "cachetools==8.0.5",
     "click==8.5.1",
-    "fastmcp==4.2.10",
+    "fastmcp==4.2.11",
     "freezegun==1.5.5",
     "httpx==0.29.0",
     "limits==5.8.0",
@@ -24,7 +24,7 @@ dependencies = [
     "tenacity==9.2.1",
     "python-multipart==0.0.37",
     "lupa==2.9",
-    "mcp==2.4.0",
+    "mcp==2.4.1",
     "cryptography==51.0.1",
     "dnspython==2.9.2",
 ]
@@ -40,7 +40,7 @@ dev = [
     "pytest-mock==3.17.0",
     "vcrpy==10.0.0",
     "ruff==0.17.8",
-    "hypothesis==6.177.1",
+    "hypothesis==6.179.0",
 ]
 
 [tool.uv]
