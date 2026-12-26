@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:56:01.687870+00:00",
+  "generated_at": "2026-12-26T09:09:54.001893+00:00",
   "total_modules": 79,
   "namespace": "terraform-ibm-modules",
   "filter_criteria": {
@@ -10,12 +10,12 @@
   },
   "modules": [
     {
-      "id": "terraform-ibm-modules/cbr/ibm/1.37.7",
+      "id": "terraform-ibm-modules/cbr/ibm/1.37.8",
       "name": "cbr",
       "description": "This module can be used to provision and configure Context Based Restrictions.",
       "category": "security",
-      "downloads": 3632555,
-      "published_at": "2026-12-12T04:17:05.123892Z",
+      "downloads": 3667862,
+      "published_at": "2026-12-19T01:51:18.620735Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-cbr",
       "submodules": [
         {
@@ -50,7 +50,7 @@
       "name": "resource-group",
       "description": "Looks up or creates an IBM Cloud resource group by name",
       "category": "management",
-      "downloads": 2568725,
+      "downloads": 2597355,
       "published_at": "2026-05-20T17:20:07.86857Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-resource-group",
       "submodules": [],
@@ -61,7 +61,7 @@
       "name": "common-utilities",
       "description": "A collection of common utility terraform modules",
       "category": "other",
-      "downloads": 1892746,
+      "downloads": 1919592,
       "published_at": "2026-06-23T16:13:10.141488Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-common-utilities",
       "submodules": [
@@ -93,12 +93,12 @@
       "readme_excerpt": "Common Terraform utilities that are used in other modules in the terraform-ibm-modules GitHub organization."
     },
     {
-      "id": "terraform-ibm-modules/cos/ibm/11.2.12",
+      "id": "terraform-ibm-modules/cos/ibm/11.2.15",
       "name": "cos",
       "description": "Configures an IBM Cloud Object Storage instance and bucket",
       "category": "storage",
-      "downloads": 1557411,
-      "published_at": "2026-12-12T16:17:13.381979Z",
+      "downloads": 1575337,
+      "published_at": "2026-12-20T13:39:41.245312Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-cos",
       "submodules": [
         {
@@ -139,19 +139,19 @@
       "name": "kms-key",
       "description": "Module for creation of KMS keys",
       "category": "security",
-      "downloads": 1154883,
+      "downloads": 1165406,
       "published_at": "2026-04-09T16:05:32.671835Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-kms-key",
       "submodules": [],
       "readme_excerpt": "This module supports creating a standard or root key in an existing key ring within a Key Protect instance. You can configure rotation and deletion policies for the keys."
     },
     {
-      "id": "terraform-ibm-modules/key-protect/ibm/2.14.1",
+      "id": "terraform-ibm-modules/key-protect/ibm/2.14.2",
       "name": "key-protect",
       "description": "Terraform module to create and work with IBM Key Protect",
       "category": "security",
-      "downloads": 1135895,
-      "published_at": "2026-12-12T08:59:01.146995Z",
+      "downloads": 1146395,
+      "published_at": "2026-12-19T09:57:09.274139Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-key-protect",
       "submodules": [],
       "readme_excerpt": "This module supports: Creating a Key Protect instance, Enabling a rotation policy for the instance, Enabling a dual authorization policy for the instance, Enabling a metrics policy for the instance, Enabling a key create and import access policy for the instance"
@@ -161,19 +161,19 @@
       "name": "kms-key-ring",
       "description": "Module to create Key Rings in a KMS instance",
       "category": "security",
-      "downloads": 1122781,
+      "downloads": 1132988,
       "published_at": "2026-04-09T11:47:07.748967Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-kms-key-ring",
       "submodules": [],
       "readme_excerpt": "This module creates a key ring to help organize keys in a Key Protect instance."
     },
     {
-      "id": "terraform-ibm-modules/kms-all-inclusive/ibm/5.6.23",
+      "id": "terraform-ibm-modules/kms-all-inclusive/ibm/5.6.25",
       "name": "kms-all-inclusive",
       "description": "Supports creating a Key Protect instance, KMS Key Rings and Keys.",
       "category": "security",
-      "downloads": 938412,
-      "published_at": "2026-12-12T12:15:36.318137Z",
+      "downloads": 946899,
+      "published_at": "2026-12-19T17:37:03.186357Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-kms-all-inclusive",
       "submodules": [],
       "readme_excerpt": "This module combines the following key management service (KMS) modules to create a full end-to-end key infrastructure: Key Protect module, KMS Key module, KMS Key Ring module"
@@ -183,7 +183,7 @@
       "name": "secrets-manager-secret-group",
       "description": "Creates a secret group in an IBM Cloud Secrets Manager instance.",
       "category": "security",
-      "downloads": 845529,
+      "downloads": 852953,
       "published_at": "2026-11-07T23:40:55.554722Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-secrets-manager-secret-group",
       "submodules": [],
@@ -194,7 +194,7 @@
       "name": "secrets-manager-secret",
       "description": "Creates secrets in a Secrets Manager instance",
       "category": "security",
-      "downloads": 686488,
+      "downloads": 692549,
       "published_at": "2026-10-27T14:19:09.501518Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-secrets-manager-secret",
       "submodules": [],
@@ -205,19 +205,19 @@
       "name": "security-group",
       "description": "Creates a security group with the option to add rules for internal IBM Cloud flows",
       "category": "networking",
-      "downloads": 681222,
+      "downloads": 685811,
       "published_at": "2026-06-26T06:34:53.895065Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-security-group",
       "submodules": [],
       "readme_excerpt": "This module supports most operations on security groups for VPC. For more information, see [About security groups](https://cloud.ibm.com/docs/vpc?topic=vpc-using-security-groups) in the IBM Cloud Docs."
     },
     {
-      "id": "terraform-ibm-modules/landing-zone-vpc/ibm/10.1.16",
+      "id": "terraform-ibm-modules/landing-zone-vpc/ibm/10.1.20",
       "name": "landing-zone-vpc",
       "description": "This module creates the Virtual Private Cloud (VPC) resources in a cloud environment, including subnets and security groups. Also Supports floating IP addresses and multiple load balancers.",
       "category": "networking",
-      "downloads": 584182,
-      "published_at": "2026-12-12T20:11:56.313083Z",
+      "downloads": 587714,
+      "published_at": "2026-12-20T20:13:10.462082Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-landing-zone-vpc",
       "submodules": [
         {
@@ -240,7 +240,7 @@
       "name": "iam-access-group",
       "description": "This module is used to create an access group, adding members to access group, defining the access group policy and adding dynamic rules to access group.",
       "category": "security",
-      "downloads": 548664,
+      "downloads": 555641,
       "published_at": "2026-11-07T12:18:47.324218Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-iam-access-group",
       "submodules": [
@@ -260,12 +260,12 @@
       "readme_excerpt": "This module is used to create an access group, adding members to access group, defining the access group policy and adding dynamic rules to access group. Access groups can be used to define a set of permissions that you want to grant to a group of users."
     },
     {
-      "id": "terraform-ibm-modules/base-ocp-vpc/ibm/4.1.10",
+      "id": "terraform-ibm-modules/base-ocp-vpc/ibm/4.1.12",
       "name": "base-ocp-vpc",
       "description": "Provisions a Red Hat OpenShift VPC cluster on IBM Cloud",
       "category": "containers",
-      "downloads": 528889,
-      "published_at": "2026-12-16T15:53:23.178114Z",
+      "downloads": 532375,
+      "published_at": "2026-12-26T04:16:28.681922Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-base-ocp-vpc",
       "submodules": [
         {
@@ -290,12 +290,12 @@
       "readme_excerpt": "Use this module to provision an [IBM Cloud Red Hat OpenShift cluster](https://cloud.ibm.com/docs/openshift?topic=openshift-getting-started) on VPC Gen2. The module either creates the required Cloud Object Storage instance or uses an existing instance. The module also supports optionally passing a key management configuration for secret encryption and boot volume encryption."
     },
     {
-      "id": "terraform-ibm-modules/trusted-profile/ibm/4.2.0",
+      "id": "terraform-ibm-modules/trusted-profile/ibm/4.2.1",
       "name": "trusted-profile",
       "description": "Create Trusted profile on IBM Cloud",
       "category": "other",
-      "downloads": 505394,
-      "published_at": "2026-06-24T09:07:39.383171Z",
+      "downloads": 510151,
+      "published_at": "2026-12-21T08:49:54.358487Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-trusted-profile",
       "submodules": [
         {
@@ -308,12 +308,12 @@
       "readme_excerpt": "This module creates a trusted profile, a set of policies given to the profile, a set of claim rules for the profile, and a set of infrastructure links to the profile."
     },
     {
-      "id": "terraform-ibm-modules/secrets-manager/ibm/3.3.2",
+      "id": "terraform-ibm-modules/secrets-manager/ibm/3.3.5",
       "name": "secrets-manager",
       "description": "This module creates a Secrets Manager instance",
       "category": "security",
-      "downloads": 499690,
-      "published_at": "2026-12-12T18:40:20.985596Z",
+      "downloads": 504877,
+      "published_at": "2026-12-20T06:44:33.603824Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-secrets-manager",
       "submodules": [
         {
@@ -336,7 +336,7 @@
       "name": "landing-zone-vsi",
       "description": "Creates Virtual Server Instances (VSI) across multiple subnets with any number of block storage volumes that are connected by any number of load balancers",
       "category": "networking",
-      "downloads": 434099,
+      "downloads": 435671,
       "published_at": "2026-12-08T04:28:35.415196Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-landing-zone-vsi",
       "submodules": [
@@ -350,23 +350,23 @@
       "readme_excerpt": "This module creates Virtual Server Instances (VSI) across multiple subnets with any number of block storage volumes that are connected by any number of load balancers."
     },
     {
-      "id": "terraform-ibm-modules/secrets-manager-private-cert-engine/ibm/2.0.16",
+      "id": "terraform-ibm-modules/secrets-manager-private-cert-engine/ibm/2.0.17",
       "name": "secrets-manager-private-cert-engine",
       "description": "Creates a private certificates engine in a Secrets Manager instance",
       "category": "security",
-      "downloads": 177324,
-      "published_at": "2026-12-12T08:18:46.215633Z",
+      "downloads": 178412,
+      "published_at": "2026-12-19T04:17:12.175288Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-secrets-manager-private-cert-engine",
       "submodules": [],
       "readme_excerpt": "This module configures a private certificates engine for a Secrets Manager instance. For more information about enabling Secrets Manager for private certificates, see [Preparing to create private certificates](https://cloud.ibm.com/docs/secrets-manager?topic=secrets-manager-prepare-order-certificates)."
     },
     {
-      "id": "terraform-ibm-modules/scc-workload-protection/ibm/2.0.2",
+      "id": "terraform-ibm-modules/scc-workload-protection/ibm/2.0.6",
       "name": "scc-workload-protection",
       "description": "Module that supports provisioning a Security and Compliance Center Workload Protection instance",
       "category": "security",
-      "downloads": 175159,
-      "published_at": "2026-12-13T04:16:09.786141Z",
+      "downloads": 176174,
+      "published_at": "2026-12-26T00:24:38.076226Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-scc-workload-protection",
       "submodules": [
         {
@@ -391,23 +391,23 @@
       "readme_excerpt": "A module for configuring an [IBM Cloud Security and Compliance Center Workload Protection](https://cloud.ibm.com/docs/workload-protection?topic=workload-protection-getting-started) instance. The module will always create a Manager resource key that connects to the SCC WP instance. Some sub-resources can be created using the [Sysdig Provider](https://registry.terraform.io/providers/sysdiglabs/sysdig/latest/docs) (see [advanced](./examples/advanced) example)."
     },
     {
-      "id": "terraform-ibm-modules/landing-zone/ibm/8.23.11",
+      "id": "terraform-ibm-modules/landing-zone/ibm/8.23.15",
       "name": "landing-zone",
       "description": "Creates a fully customizable VPC environment and compute resources (VSI, Red Hat OpenShift) with presets designed to meet strict compliance needs.",
       "category": "containers",
-      "downloads": 173382,
-      "published_at": "2026-12-08T07:03:58.536808Z",
+      "downloads": 174069,
+      "published_at": "2026-12-25T20:08:42.987787Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-landing-zone",
       "submodules": [],
       "readme_excerpt": "The second route is to use the `override.json` to create a fully customized environment based on the starting template. By default, each pattern's `override.json` is set to contain the default environment configuration. You can use the `override.json` in the respective pattern directory by setting the template input `override` variable to `true`. Each value in `override.json` corresponds directly to a variable value from this root module, which each pattern uses to create your environment."
     },
     {
-      "id": "terraform-ibm-modules/vpe-gateway/ibm/5.6.6",
+      "id": "terraform-ibm-modules/vpe-gateway/ibm/5.6.7",
       "name": "vpe-gateway",
       "description": "Create Virtual Private Endpoint Gateways across VPC subnets.",
       "category": "networking",
-      "downloads": 158212,
-      "published_at": "2026-12-12T20:12:41.841304Z",
+      "downloads": 159626,
+      "published_at": "2026-12-19T12:28:12.603577Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-vpe-gateway",
       "submodules": [
         {
@@ -424,30 +424,30 @@
       "name": "namespace",
       "description": "Configures a Kubernetes namespace or Openshift project.",
       "category": "management",
-      "downloads": 147805,
+      "downloads": 148598,
       "published_at": "2026-06-19T06:53:24.375231Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-namespace",
       "submodules": [],
       "readme_excerpt": "This module supports creating multiple Kubernetes namespaces / OpenShift projects with optional annotations and labels."
     },
     {
-      "id": "terraform-ibm-modules/secrets-manager-private-cert/ibm/1.12.21",
+      "id": "terraform-ibm-modules/secrets-manager-private-cert/ibm/1.12.22",
       "name": "secrets-manager-private-cert",
       "description": "Orders a private certificate secret in a Secrets Manager instance that has the private certificates engine configured",
       "category": "security",
-      "downloads": 143351,
-      "published_at": "2026-12-12T08:19:37.417652Z",
+      "downloads": 144801,
+      "published_at": "2026-12-19T12:22:01.908756Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-secrets-manager-private-cert",
       "submodules": [],
       "readme_excerpt": "This module creates a private certificate in an existing Secrets Manager instance that has a configured [Private Certificate Engine](https://cloud.ibm.com/docs/secrets-manager?topic=secrets-manager-certificates&interface=ui)."
     },
     {
-      "id": "terraform-ibm-modules/cloud-logs/ibm/3.0.3",
+      "id": "terraform-ibm-modules/cloud-logs/ibm/3.0.7",
       "name": "cloud-logs",
       "description": "This module supports configuring an IBM Cloud Logs instance, log routing tenants to enable platform logs and cloud logs policies.",
       "category": "observability",
-      "downloads": 119837,
-      "published_at": "2026-12-12T20:16:30.031831Z",
+      "downloads": 121253,
+      "published_at": "2026-12-20T20:18:15.024001Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-cloud-logs",
       "submodules": [
         {
@@ -478,40 +478,11 @@
       "readme_excerpt": "This module supports configuring an IBM Cloud Logs instance and cloud logs policies. To route platform logs to the instance, use the [logs_router submodule](./modules/logs_router)."
     },
     {
-      "id": "terraform-ibm-modules/app-configuration/ibm/1.21.1",
-      "name": "app-configuration",
-      "description": "Create an App Configuration instance and optionally allows for multiple App Configuration Collections to be created.",
-      "category": "management",
-      "downloads": 110346,
-      "published_at": "2026-12-07T04:31:22.446082Z",
-      "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-app-configuration",
-      "submodules": [
-        {
-          "path": "modules/fscloud",
-          "name": "fscloud",
-          "description": "This is a profile for App Configuration that meets Financial Services Cloud requirements.",
-          "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-app-configuration/tree/main/modules/fscloud"
-        }
-      ],
-      "readme_excerpt": "Create an App Configuration instance and optionally allows for multiple App Configuration Collections to be created."
-    },
-    {
-      "id": "terraform-ibm-modules/client-to-site-vpn/ibm/3.6.16",
-      "name": "client-to-site-vpn",
-      "description": "Creates a client-to-site VPN gateway in a VPC",
-      "category": "networking",
-      "downloads": 107345,
-      "published_at": "2026-12-12T18:38:51.162768Z",
-      "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-client-to-site-vpn",
-      "submodules": [],
-      "readme_excerpt": "This module automates the provisioning of a client-to-site VPN in a VPC cluster. For more information, see [About client-to-site VPN servers](https://cloud.ibm.com/docs/vpc?topic=vpc-vpn-client-to-site-overview) in the IBM Cloud docs."
-    },
-    {
       "id": "terraform-ibm-modules/site-to-site-vpn/ibm/3.1.0",
       "name": "site-to-site-vpn",
       "description": "Automation for configuring site-to-site VPN gateways.",
       "category": "networking",
-      "downloads": 107032,
+      "downloads": 116231,
       "published_at": "2026-06-26T06:35:57.506243Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-site-to-site-vpn",
       "submodules": [
@@ -531,11 +502,40 @@
       "readme_excerpt": "This module automates the provisioning of a site-to-site VPN. For more information, see [About site-to-site VPN](https://cloud.ibm.com/docs/vpc?topic=vpc-using-vpn) in the IBM Cloud docs."
     },
     {
+      "id": "terraform-ibm-modules/app-configuration/ibm/1.21.2",
+      "name": "app-configuration",
+      "description": "Create an App Configuration instance and optionally allows for multiple App Configuration Collections to be created.",
+      "category": "management",
+      "downloads": 111564,
+      "published_at": "2026-12-26T00:23:45.080482Z",
+      "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-app-configuration",
+      "submodules": [
+        {
+          "path": "modules/fscloud",
+          "name": "fscloud",
+          "description": "This is a profile for App Configuration that meets Financial Services Cloud requirements.",
+          "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-app-configuration/tree/main/modules/fscloud"
+        }
+      ],
+      "readme_excerpt": "Create an App Configuration instance and optionally allows for multiple App Configuration Collections to be created."
+    },
+    {
+      "id": "terraform-ibm-modules/client-to-site-vpn/ibm/3.6.18",
+      "name": "client-to-site-vpn",
+      "description": "Creates a client-to-site VPN gateway in a VPC",
+      "category": "networking",
+      "downloads": 107866,
+      "published_at": "2026-12-19T17:39:35.320774Z",
+      "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-client-to-site-vpn",
+      "submodules": [],
+      "readme_excerpt": "This module automates the provisioning of a client-to-site VPN in a VPC cluster. For more information, see [About client-to-site VPN servers](https://cloud.ibm.com/docs/vpc?topic=vpc-vpn-client-to-site-overview) in the IBM Cloud docs."
+    },
+    {
       "id": "terraform-ibm-modules/cloud-monitoring/ibm/1.17.3",
       "name": "cloud-monitoring",
       "description": "This module supports configuring an IBM Cloud Monitoring instance and IBM Cloud Metrics Routing.",
       "category": "observability",
-      "downloads": 103609,
+      "downloads": 104610,
       "published_at": "2026-12-07T04:36:49.872778Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-cloud-monitoring",
       "submodules": [
@@ -555,23 +555,23 @@
       "readme_excerpt": "This module supports configuring an IBM Cloud Monitoring instance, metrics routing target, routes and settings."
     },
     {
-      "id": "terraform-ibm-modules/secrets-manager-public-cert-engine/ibm/1.8.17",
+      "id": "terraform-ibm-modules/secrets-manager-public-cert-engine/ibm/1.8.18",
       "name": "secrets-manager-public-cert-engine",
       "description": "Creates a public certificates engine in a Secrets Manager instance",
       "category": "security",
-      "downloads": 98349,
-      "published_at": "2026-12-12T08:20:21.731258Z",
+      "downloads": 99032,
+      "published_at": "2026-12-19T16:14:45.483069Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-secrets-manager-public-cert-engine",
       "submodules": [],
       "readme_excerpt": "This module configures a public certificates engine for a Secrets Manager instance. For more information about enabling Secrets Manager for public certificates, see [Preparing to order public certificates](https://cloud.ibm.com/docs/secrets-manager?topic=secrets-manager-prepare-order-certificates)."
     },
     {
-      "id": "terraform-ibm-modules/event-notifications/ibm/3.1.14",
+      "id": "terraform-ibm-modules/event-notifications/ibm/3.1.18",
       "name": "event-notifications",
       "description": "A module for creating IBM Cloud Event Notifications",
       "category": "observability",
-      "downloads": 94303,
-      "published_at": "2026-12-13T00:46:58.074111Z",
+      "downloads": 94804,
+      "published_at": "2026-12-20T20:15:25.550147Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-event-notifications",
       "submodules": [
         {
@@ -588,7 +588,7 @@
       "name": "code-engine",
       "description": "Provisions and configures IBM Cloud Code Engine.",
       "category": "containers",
-      "downloads": 89433,
+      "downloads": 91720,
       "published_at": "2026-11-08T04:18:56.701025Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-code-engine",
       "submodules": [
@@ -648,7 +648,7 @@
       "name": "vpc",
       "description": "Provisions and configures IBM Cloud VPC resources",
       "category": "networking",
-      "downloads": 86451,
+      "downloads": 86941,
       "published_at": "2026-09-11T08:10:15.038283Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-vpc",
       "submodules": [
@@ -746,23 +746,23 @@
       "readme_excerpt": "This module provides a comprehensive solution for managing IBM Cloud Virtual Private Cloud (VPC) infrastructure. It includes a main module and several submodules, enabling you to create, configure, and manage VPC components either individually or through the main module."
     },
     {
-      "id": "terraform-ibm-modules/activity-tracker/ibm/2.1.18",
+      "id": "terraform-ibm-modules/activity-tracker/ibm/2.1.23",
       "name": "activity-tracker",
       "description": "This module supports provisioning an IBM Cloud Activity Tracker Event Routing target & routes",
       "category": "observability",
-      "downloads": 82493,
-      "published_at": "2026-12-12T20:16:50.749751Z",
+      "downloads": 84291,
+      "published_at": "2026-12-20T20:18:36.559407Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-activity-tracker",
       "submodules": [],
       "readme_excerpt": "This module supports configuring an IBM Cloud Activity Tracker event routing target, routes and settings."
     },
     {
-      "id": "terraform-ibm-modules/container-registry/ibm/3.0.2",
+      "id": "terraform-ibm-modules/container-registry/ibm/3.0.3",
       "name": "container-registry",
       "description": "Implements IBM Container Registry namespace and retention policy",
       "category": "containers",
-      "downloads": 72221,
-      "published_at": "2026-12-12T11:08:29.907465Z",
+      "downloads": 74416,
+      "published_at": "2026-12-19T09:53:32.857658Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-container-registry",
       "submodules": [
         {
@@ -791,7 +791,7 @@
       "name": "iam-serviceid-apikey-secrets-manager",
       "description": "This module creates a service ID API key (associated with an existing service ID) and stores it as a dynamic secret in an existing Secrets Manager instance.",
       "category": "security",
-      "downloads": 71761,
+      "downloads": 72237,
       "published_at": "2026-08-20T12:22:23.933212Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-iam-serviceid-apikey-secrets-manager",
       "submodules": [],
@@ -802,7 +802,7 @@
       "name": "iam-account-settings",
       "description": "Configures standard IAM parameters and account settings",
       "category": "security",
-      "downloads": 66920,
+      "downloads": 67948,
       "published_at": "2026-12-12T11:10:28.082851Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-iam-account-settings",
       "submodules": [
@@ -826,19 +826,19 @@
       "name": "dedicated-host",
       "description": "This module provisions dedicated hosts and dedicated host groups, which are designed to provide total isolation, control, and security for your heavy, mission-critical workloads.",
       "category": "compute",
-      "downloads": 58574,
+      "downloads": 58799,
       "published_at": "2026-07-06T05:33:35.007885Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-dedicated-host",
       "submodules": [],
       "readme_excerpt": "This module used to provision dedicated Host which is a fully dedicated, single-tenant physical server hosted in IBM Cloud data centers. It is designed for enterprises that require strict isolation of workloads, enhanced security, and consistent performance. With a dedicated host, customers have full control over server allocation, resource usage, and compliance requirements while leveraging the scalability and reliability of the IBM Cloud."
     },
     {
-      "id": "terraform-ibm-modules/icd-postgresql/ibm/6.1.0",
+      "id": "terraform-ibm-modules/icd-postgresql/ibm/6.1.3",
       "name": "icd-postgresql",
       "description": "Implements an instance of the IBM Cloud Databases for PostgreSQL service.",
       "category": "database",
-      "downloads": 52846,
-      "published_at": "2026-12-17T13:44:50.616997Z",
+      "downloads": 53249,
+      "published_at": "2026-12-26T07:26:14.449692Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-icd-postgresql",
       "submodules": [
         {
@@ -855,7 +855,7 @@
       "name": "secrets-manager-public-cert",
       "description": "Orders a public certificate secret in a Secrets Manager instance that has the public certificates engine configured",
       "category": "security",
-      "downloads": 47174,
+      "downloads": 47600,
       "published_at": "2026-04-11T19:59:02.020081Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-secrets-manager-public-cert",
       "submodules": [],
@@ -866,7 +866,7 @@
       "name": "iam-service-id",
       "description": "Create an IAM service IDs and adds policies to them.",
       "category": "security",
-      "downloads": 44949,
+      "downloads": 46586,
       "published_at": "2026-06-19T14:04:23.613695Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-iam-service-id",
       "submodules": [],
@@ -877,7 +877,7 @@
       "name": "bare-metal-vpc",
       "description": "Configure a Bare Metal Server for VPC",
       "category": "networking",
-      "downloads": 43005,
+      "downloads": 43174,
       "published_at": "2026-07-08T05:55:59.39093Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-bare-metal-vpc",
       "submodules": [
@@ -891,45 +891,45 @@
       "readme_excerpt": "The IBM Cloud Bare Metal Server Deployment Module provisions IBM Cloud Bare Metal Servers for VPC in a flexible and scalable manner. It supports deploying single or multiple servers, dynamically distributing them across one or more subnets while ensuring each instance is uniquely named."
     },
     {
-      "id": "terraform-ibm-modules/logs-agent/ibm/1.26.13",
+      "id": "terraform-ibm-modules/logs-agent/ibm/1.26.14",
       "name": "logs-agent",
       "description": "Terraform module to deploy the IBM Cloud Logs Agent on a Cluster",
       "category": "observability",
-      "downloads": 40927,
-      "published_at": "2026-12-18T04:36:28.743473Z",
+      "downloads": 41486,
+      "published_at": "2026-12-22T00:15:42.20058Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-logs-agent",
       "submodules": [],
       "readme_excerpt": "This module deploys the following logs agent to an IBM Cloud Red Hat OpenShift Container Platform or Kubernetes cluster: Logs agent"
+    },
+    {
+      "id": "terraform-ibm-modules/s2s-auth/ibm/2.3.19",
+      "name": "s2s-auth",
+      "description": "This module is to set up a list of s2s authorization policies, and cbr rules",
+      "category": "security",
+      "downloads": 41053,
+      "published_at": "2026-12-19T12:28:34.931126Z",
+      "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-s2s-auth",
+      "submodules": [],
+      "readme_excerpt": "This module generates authorization policies and context-based restriction (CBR) rules to enable access and restrictions between a source service and a target service."
     },
     {
       "id": "terraform-ibm-modules/monitoring-agent/ibm/1.25.18",
       "name": "monitoring-agent",
       "description": "Deploys an agent to monitor metrics and security data on an IBM Cloud Red Hat OpenShift Container Platform or Kubernetes cluster.",
       "category": "observability",
-      "downloads": 40330,
+      "downloads": 40771,
       "published_at": "2026-11-28T02:05:00.415706Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-monitoring-agent",
       "submodules": [],
       "readme_excerpt": "This module supports the provisioning of an agent to an IBM Cloud Red Hat OpenShift Container Platform or Kubernetes cluster. The agent can be configured for: Metrics monitoring with IBM Cloud Monitoring"
     },
     {
-      "id": "terraform-ibm-modules/s2s-auth/ibm/2.3.17",
-      "name": "s2s-auth",
-      "description": "This module is to set up a list of s2s authorization policies, and cbr rules",
-      "category": "security",
-      "downloads": 39014,
-      "published_at": "2026-12-12T12:17:23.910825Z",
-      "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-s2s-auth",
-      "submodules": [],
-      "readme_excerpt": "This module generates authorization policies and context-based restriction (CBR) rules to enable access and restrictions between a source service and a target service."
-    },
-    {
-      "id": "terraform-ibm-modules/vpc-private-path/ibm/1.10.6",
+      "id": "terraform-ibm-modules/vpc-private-path/ibm/1.10.7",
       "name": "vpc-private-path",
       "description": "Configure Private Path services to provide private connectivity for IBM Cloud and third-party services.",
       "category": "networking",
-      "downloads": 34580,
-      "published_at": "2026-12-12T08:30:23.225766Z",
+      "downloads": 34826,
+      "published_at": "2026-12-19T12:23:45.154422Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-vpc-private-path",
       "submodules": [],
       "readme_excerpt": "The Private Path solution solves security, privacy and complexity problems. Through Private Path, providers can deliver their services over the IBM Cloud private network backbone, ensuring secure and private interactions for consumers. Providers can offer their services to IBM Cloud customers over Private Path using the IBM Cloud infrastructure. Private Path components are used when connecting to IBM Cloud services, and can now be used for third-party applications and services. [Learn more](https://cloud.ibm.com/docs/private-path?topic=private-path-overview)"
@@ -939,7 +939,7 @@
       "name": "icd-redis",
       "description": "Implements an instance of IBM Cloud Databases for Redis.",
       "category": "database",
-      "downloads": 32191,
+      "downloads": 32365,
       "published_at": "2026-12-13T01:33:00.596493Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-icd-redis",
       "submodules": [
@@ -953,12 +953,12 @@
       "readme_excerpt": "This module implements an instance of IBM Cloud Databases for Redis."
     },
     {
-      "id": "terraform-ibm-modules/icd-mysql/ibm/5.1.1",
+      "id": "terraform-ibm-modules/icd-mysql/ibm/5.1.2",
       "name": "icd-mysql",
       "description": "Creates and configures an IBM Cloud Databases for MySQL instance",
       "category": "database",
-      "downloads": 30378,
-      "published_at": "2026-12-12T18:40:36.153403Z",
+      "downloads": 30514,
+      "published_at": "2026-12-26T07:30:59.944946Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-icd-mysql",
       "submodules": [
         {
@@ -975,7 +975,7 @@
       "name": "transit-gateway",
       "description": "Provisions IBM Cloud Transit Gateway in an IBM Cloud account.",
       "category": "networking",
-      "downloads": 29903,
+      "downloads": 30036,
       "published_at": "2026-12-16T08:56:51.648859Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-transit-gateway",
       "submodules": [
@@ -993,7 +993,7 @@
       "name": "external-secrets-operator",
       "description": "Synchronizes secrets between Secrets Manager and an IBM Cloud OpenShift cluster",
       "category": "security",
-      "downloads": 28515,
+      "downloads": 28663,
       "published_at": "2026-12-09T00:14:57.127153Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-external-secrets-operator",
       "submodules": [
@@ -1025,12 +1025,12 @@
       "readme_excerpt": "This module automates the installation and configuration of the [External Secrets Operator](https://external-secrets.io/) in a cluster."
     },
     {
-      "id": "terraform-ibm-modules/watsonx-ai/ibm/3.0.2",
+      "id": "terraform-ibm-modules/watsonx-ai/ibm/3.0.4",
       "name": "watsonx-ai",
       "description": "Terraform module to create and configure watsonx.ai Project",
       "category": "ai-ml",
-      "downloads": 24528,
-      "published_at": "2026-12-12T20:16:12.617529Z",
+      "downloads": 24856,
+      "published_at": "2026-12-20T06:46:11.446637Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-watsonx-ai",
       "submodules": [
         {
@@ -1055,12 +1055,12 @@
       "readme_excerpt": "This module supports the following: Provisions the following services, `watsonx.ai Studio` (formerly known as `Watson Studio`), `watsonx.ai Runtime` (formerly known as `Watson Machine Learning`), Creates a starter `watsonx.ai` project."
     },
     {
-      "id": "terraform-ibm-modules/event-streams/ibm/7.2.1",
+      "id": "terraform-ibm-modules/event-streams/ibm/7.2.2",
       "name": "event-streams",
       "description": "Module that supports provisioning and configuring IBM Cloud Event Streams",
       "category": "integration",
-      "downloads": 24023,
-      "published_at": "2026-11-10T11:13:03.861859Z",
+      "downloads": 24242,
+      "published_at": "2026-12-23T05:34:18.424724Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-event-streams",
       "submodules": [
         {
@@ -1073,12 +1073,12 @@
       "readme_excerpt": "This module implements IBM Event Streams for IBM Cloud with topics, partitions, throughput, storage size, cleanup policy, retention time, retention size, segment size, and schema."
     },
     {
-      "id": "terraform-ibm-modules/backup-recovery/ibm/2.0.2",
+      "id": "terraform-ibm-modules/backup-recovery/ibm/2.0.3",
       "name": "backup-recovery",
       "description": "Backup and Recovery is a managed service for File and folder backup & Database servers (such as MS SQL Server) in VMware and VPC environments running on IBM Cloud.",
       "category": "database",
-      "downloads": 18743,
-      "published_at": "2026-12-12T04:34:22.764634Z",
+      "downloads": 19343,
+      "published_at": "2026-12-19T01:59:05.405553Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-backup-recovery",
       "submodules": [],
       "readme_excerpt": "This module provisions an **IBM Backup and Recovery Service (BRS)** instance, a **data source connection**, and generates a **registration token** for agent installation. It supports both creating new resources and referencing existing ones."
@@ -1088,7 +1088,7 @@
       "name": "ocp-service-mesh",
       "description": "Automation for configuring Red Hat OpenShift Service Mesh",
       "category": "containers",
-      "downloads": 14611,
+      "downloads": 14693,
       "published_at": "2026-09-25T16:36:25.740682Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-ocp-service-mesh",
       "submodules": [
@@ -1148,7 +1148,7 @@
       "name": "icd-mongodb",
       "description": "Module that provisions IBM Cloud Databases for MongoDB",
       "category": "database",
-      "downloads": 8214,
+      "downloads": 8225,
       "published_at": "2026-12-07T05:51:09.459578Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-icd-mongodb",
       "submodules": [
@@ -1166,7 +1166,7 @@
       "name": "mq-cloud",
       "description": "Provisions and configures IBM Cloud MQ on Cloud.",
       "category": "integration",
-      "downloads": 8009,
+      "downloads": 8086,
       "published_at": "2026-11-08T04:19:34.996407Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-mq-cloud",
       "submodules": [
@@ -1228,12 +1228,12 @@
       "readme_excerpt": "[![Graduated (Supported)](https://img.shields.io/badge/status-Graduated%20(Supported)-brightgreen?style=plastic)](https://terraform-ibm-modules.github.io/documentation/#/badge-status)"
     },
     {
-      "id": "terraform-ibm-modules/icd-elasticsearch/ibm/4.0.4",
+      "id": "terraform-ibm-modules/icd-elasticsearch/ibm/4.0.7",
       "name": "icd-elasticsearch",
       "description": "Implements an instance of the IBM Cloud Databases for Elasticsearch service.",
       "category": "database",
-      "downloads": 7787,
-      "published_at": "2026-12-13T01:34:23.458956Z",
+      "downloads": 7805,
+      "published_at": "2026-12-26T07:27:36.296279Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-icd-elasticsearch",
       "submodules": [
         {
@@ -1246,12 +1246,12 @@
       "readme_excerpt": "This module implements an instance of the IBM Cloud Databases for Elasticsearch service supporting IBM classic platform (Gen 1) or the latest VPC platform (Gen 2). For an overview of differentiators and introduction to the latest VPC platform (Gen 2), see [Overview of Gen 1 and Gen 2 compute](https://cloud.ibm.com/docs/cloud-databases-gen2?topic=cloud-databases-gen2-overview-gen1-gen2) and [Databases for Elasticsearch Gen 2](https://cloud.ibm.com/docs/databases-for-elasticsearch-gen2)."
     },
     {
-      "id": "terraform-ibm-modules/catalog-management/ibm/1.5.11",
+      "id": "terraform-ibm-modules/catalog-management/ibm/1.5.12",
       "name": "catalog-management",
       "description": "Automation to manage an IBM Cloud catalog",
       "category": "management",
-      "downloads": 6888,
-      "published_at": "2026-12-12T04:28:56.269986Z",
+      "downloads": 6989,
+      "published_at": "2026-12-19T01:56:36.409202Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-catalog-management",
       "submodules": [
         {
@@ -1264,12 +1264,12 @@
       "readme_excerpt": "Automation to manage an IBM Cloud catalog."
     },
     {
-      "id": "terraform-ibm-modules/secrets-manager-custom-credentials-engine/ibm/1.2.18",
+      "id": "terraform-ibm-modules/secrets-manager-custom-credentials-engine/ibm/1.2.19",
       "name": "secrets-manager-custom-credentials-engine",
       "description": "Creates a custom credentials engine in a Secrets Manager instance",
       "category": "security",
-      "downloads": 6249,
-      "published_at": "2026-12-13T01:38:36.509013Z",
+      "downloads": 6438,
+      "published_at": "2026-12-19T04:22:34.231629Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-secrets-manager-custom-credentials-engine",
       "submodules": [],
       "readme_excerpt": "This module configures a custom credentials engine for a Secrets Manager instance. For more information about enabling Secrets Manager for custom credentials engine, see [Preparing to create custom credentials engine](https://cloud.ibm.com/docs/secrets-manager?topic=secrets-manager-custom-credentials-prepare)."
@@ -1279,7 +1279,7 @@
       "name": "cis",
       "description": "Terraform module to create and work with internet services on IBM Cloud",
       "category": "networking",
-      "downloads": 6203,
+      "downloads": 6270,
       "published_at": "2026-07-22T09:59:34.253204Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-cis",
       "submodules": [
@@ -1317,12 +1317,12 @@
       "readme_excerpt": "This module provisions an IBM Cloud Internet Services (CIS) instance and configures domain to the CIS instance. The module includes the submodules to add the following features to a CIS instance."
     },
     {
-      "id": "terraform-ibm-modules/icd-rabbitmq/ibm/5.0.3",
+      "id": "terraform-ibm-modules/icd-rabbitmq/ibm/5.0.5",
       "name": "icd-rabbitmq",
       "description": "Implements an instance of the IBM Cloud Messages for RabbitMQ.",
       "category": "database",
-      "downloads": 6026,
-      "published_at": "2026-12-13T01:34:07.074201Z",
+      "downloads": 6040,
+      "published_at": "2026-12-26T07:27:20.67288Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-icd-rabbitmq",
       "submodules": [
         {
@@ -1339,19 +1339,19 @@
       "name": "landing-zone-vsi-autoscale",
       "description": "This module creates an Auto Scale for VPC instance group which dynamically creates virtual server instances to meet the demands of your environment.",
       "category": "networking",
-      "downloads": 4912,
+      "downloads": 4931,
       "published_at": "2026-11-10T09:29:00.577219Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-landing-zone-vsi-autoscale",
       "submodules": [],
       "readme_excerpt": "This module creates an Auto Scale for VPC instance group which dynamically creates virtual server instances to meet the demands of your environment. The virtual server instances (VSI) prescribed via an instance template can be connected to a load balancers."
     },
     {
-      "id": "terraform-ibm-modules/appid/ibm/1.8.9",
+      "id": "terraform-ibm-modules/appid/ibm/1.8.10",
       "name": "appid",
       "description": "Creates an IBM AppID instance.",
       "category": "security",
-      "downloads": 4291,
-      "published_at": "2026-12-12T04:20:13.635309Z",
+      "downloads": 4332,
+      "published_at": "2026-12-26T07:28:39.679562Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-appid",
       "submodules": [
         {
@@ -1364,12 +1364,12 @@
       "readme_excerpt": "This module creates an IBM AppID instance and a resource key."
     },
     {
-      "id": "terraform-ibm-modules/cloudant/ibm/1.9.27",
+      "id": "terraform-ibm-modules/cloudant/ibm/1.9.31",
       "name": "cloudant",
       "description": "Deploys and configures an IBM Cloudant instance",
       "category": "database",
-      "downloads": 4016,
-      "published_at": "2026-12-13T00:47:45.081533Z",
+      "downloads": 4041,
+      "published_at": "2026-12-20T13:39:55.91517Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-cloudant",
       "submodules": [
         {
@@ -1382,34 +1382,34 @@
       "readme_excerpt": "This module supports provisioning a instance of the IBM Cloudant service. With a Lite plan, the instance is provisioned on a multi-tenant environment. With a standard plan, the instance can be provisioned either on a multi-tenant or on a dedicated environment. The module also supports the `standard-gen2` plan for Gen2 deployments. For more information, see [Plans and provisioning](https://cloud.ibm.com/docs/Cloudant?topic=Cloudant-ibm-cloud-public)."
     },
     {
-      "id": "terraform-ibm-modules/watsonx-data/ibm/1.16.26",
+      "id": "terraform-ibm-modules/watsonx-data/ibm/1.16.29",
       "name": "watsonx-data",
       "description": "Terraform module to create and work with IBM watsonx.data",
       "category": "ai-ml",
-      "downloads": 3583,
-      "published_at": "2026-12-18T07:35:16.586906Z",
+      "downloads": 3605,
+      "published_at": "2026-12-20T06:46:20.682601Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-watsonx-data",
       "submodules": [],
       "readme_excerpt": "This module supports provisioning the following: Provisioning watsonx.data instance with a selectable service plan"
     },
     {
-      "id": "terraform-ibm-modules/account-infrastructure-base/ibm/3.5.14",
+      "id": "terraform-ibm-modules/account-infrastructure-base/ibm/3.5.16",
       "name": "account-infrastructure-base",
       "description": "A general base layer module for setting up a newly provisioned account.",
       "category": "management",
-      "downloads": 1767,
-      "published_at": "2026-12-12T16:28:09.957874Z",
+      "downloads": 1780,
+      "published_at": "2026-12-26T00:24:23.561037Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-account-infrastructure-base",
       "submodules": [],
       "readme_excerpt": "This module is a general base layer module for setting up a newly provisioned account with a default provision of: Base Resource Group, IAM Account Settings, Trusted Profile + Access Group for Projects, CBR Rules + Zones"
     },
     {
-      "id": "terraform-ibm-modules/base-iks-vpc/ibm/1.3.11",
+      "id": "terraform-ibm-modules/base-iks-vpc/ibm/1.3.12",
       "name": "base-iks-vpc",
       "description": "Provisions a Kubernetes VPC cluster on IBM Cloud",
       "category": "containers",
-      "downloads": 1338,
-      "published_at": "2026-12-01T04:54:58.527296Z",
+      "downloads": 1778,
+      "published_at": "2026-12-22T05:07:17.976874Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-base-iks-vpc",
       "submodules": [
         {
@@ -1422,22 +1422,11 @@
       "readme_excerpt": "Use this module to provision an [IBM Cloud Kubernetes Service cluster](https://cloud.ibm.com/docs/containers?topic=containers-getting-started) on VPC Gen2. The module supports optionally passing a key management configuration for secret encryption and boot volume encryption."
     },
     {
-      "id": "terraform-ibm-modules/watsonx-orchestrate/ibm/1.14.19",
-      "name": "watsonx-orchestrate",
-      "description": "Terraform module to create and work with IBM watsonx Orchestrate.",
-      "category": "ai-ml",
-      "downloads": 1317,
-      "published_at": "2026-12-12T04:54:43.078934Z",
-      "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-watsonx-orchestrate",
-      "submodules": [],
-      "readme_excerpt": "The IBM watsonx Orchestrate Terraform module is designed to automate the deployment and configuration of the IBM watsonx Orchestrate, a multi-tenant and cloud-native solution that is deployed as a managed software as a service (SaaS) or that you can install on premises.For more information visit [here](https://www.ibm.com/docs/en/watsonx/watson-orchestrate/current)"
-    },
-    {
       "id": "terraform-ibm-modules/hpcs/ibm/1.9.0",
       "name": "hpcs",
       "description": "Create and configure an IBM Cloud Hyper Protect Crypto Services instance.",
       "category": "security",
-      "downloads": 1258,
+      "downloads": 1391,
       "published_at": "2026-06-26T06:32:37.237951Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-hpcs",
       "submodules": [
@@ -1451,23 +1440,34 @@
       "readme_excerpt": "You can use this module to provision an IBM Cloud Hyper Protect Crypto Services (HPCS) instance."
     },
     {
-      "id": "terraform-ibm-modules/watsonx-discovery/ibm/1.14.21",
+      "id": "terraform-ibm-modules/watsonx-orchestrate/ibm/1.14.20",
+      "name": "watsonx-orchestrate",
+      "description": "Terraform module to create and work with IBM watsonx Orchestrate.",
+      "category": "ai-ml",
+      "downloads": 1329,
+      "published_at": "2026-12-19T04:19:49.858086Z",
+      "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-watsonx-orchestrate",
+      "submodules": [],
+      "readme_excerpt": "The IBM watsonx Orchestrate Terraform module is designed to automate the deployment and configuration of the IBM watsonx Orchestrate, a multi-tenant and cloud-native solution that is deployed as a managed software as a service (SaaS) or that you can install on premises.For more information visit [here](https://www.ibm.com/docs/en/watsonx/watson-orchestrate/current)"
+    },
+    {
+      "id": "terraform-ibm-modules/watsonx-discovery/ibm/1.14.22",
       "name": "watsonx-discovery",
       "description": "Terraform module to create and work with IBM watson Discovery.",
       "category": "ai-ml",
-      "downloads": 1034,
-      "published_at": "2026-12-12T04:35:47.45266Z",
+      "downloads": 1047,
+      "published_at": "2026-12-19T20:18:07.124858Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-watsonx-discovery",
       "submodules": [],
       "readme_excerpt": "The IBM Watson Discovery terraform module is designed to automate the deployment and configuration of IBM Watson Discovery,which is an intelligent document processing engine that helps to gain insights from complex business documents."
     },
     {
-      "id": "terraform-ibm-modules/watsonx-governance/ibm/1.13.19",
+      "id": "terraform-ibm-modules/watsonx-governance/ibm/1.13.20",
       "name": "watsonx-governance",
       "description": "Terraform module to create and work with IBM watsonx.governance.",
       "category": "ai-ml",
-      "downloads": 932,
-      "published_at": "2026-12-12T04:36:41.495044Z",
+      "downloads": 944,
+      "published_at": "2026-12-19T04:20:28.442333Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-watsonx-governance",
       "submodules": [],
       "readme_excerpt": "The IBM watsonx.governance Terraform module is designed to automate the deployment and configuration of IBM watsonx.governance, which is a toolkit which seamlessly integrates with your existing systems to automate and accelerate responsible AI workflows to help save time, reduce costs and comply with regulations."
@@ -1477,7 +1477,7 @@
       "name": "vpc-file-storage",
       "description": "This module creates a File Storage for VPC instance",
       "category": "networking",
-      "downloads": 929,
+      "downloads": 939,
       "published_at": "2026-08-15T12:16:42.461447Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-vpc-file-storage",
       "submodules": [
@@ -1513,19 +1513,19 @@
       "name": "db2-cloud",
       "description": "Provision a fully managed, high performance transactional database for mission critical workloads.",
       "category": "database",
-      "downloads": 899,
+      "downloads": 908,
       "published_at": "2026-12-12T04:38:11.304413Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-db2-cloud",
       "submodules": [],
       "readme_excerpt": "This module creates a DB2 instance on IBM Cloud"
     },
     {
-      "id": "terraform-ibm-modules/enterprise/ibm/1.6.22",
+      "id": "terraform-ibm-modules/enterprise/ibm/1.6.23",
       "name": "enterprise",
       "description": "Creates accounts and account-groups in an existing enterprise",
       "category": "management",
-      "downloads": 826,
-      "published_at": "2026-12-07T04:30:51.244568Z",
+      "downloads": 839,
+      "published_at": "2026-12-19T09:54:56.830241Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-enterprise",
       "submodules": [
         {
@@ -1554,7 +1554,7 @@
       "name": "vpc-private-path-external-connectivity",
       "description": "Automation to create ALB and PPNLB to support on-prem connectivity",
       "category": "networking",
-      "downloads": 723,
+      "downloads": 730,
       "published_at": "2026-10-18T03:20:48.887708Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-vpc-private-path-external-connectivity",
       "submodules": [],
@@ -1565,7 +1565,7 @@
       "name": "terraform-enterprise",
       "description": "This repository provides a top-level Terraform module for deploying and managing HashiCorp Terraform Enterprise (TFE) on IBM Cloud Red Hat OpenShift clusters.",
       "category": "management",
-      "downloads": 606,
+      "downloads": 617,
       "published_at": "2026-12-14T07:41:55.20675Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-terraform-enterprise",
       "submodules": [
@@ -1595,7 +1595,7 @@
       "name": "icd-valkey",
       "description": "Implements an instance of IBM Cloud Databases for Valkey.",
       "category": "database",
-      "downloads": 520,
+      "downloads": 530,
       "published_at": "2026-12-13T01:39:37.38388Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-icd-valkey",
       "submodules": [],
@@ -1606,7 +1606,7 @@
       "name": "iks-ocp-backup-recovery",
       "description": "Automation for configuring backup and recovery for Kubernetes and Openshift clusters on IBM Cloud.",
       "category": "containers",
-      "downloads": 508,
+      "downloads": 517,
       "published_at": "2026-12-14T09:24:35.049605Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-iks-ocp-backup-recovery",
       "submodules": [],
@@ -1617,7 +1617,7 @@
       "name": "schematics-agent",
       "description": "Creates a Schematics Agent and deploys it on the existing cluster.",
       "category": "containers",
-      "downloads": 432,
+      "downloads": 489,
       "published_at": "2026-12-14T07:38:36.132775Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-schematics-agent",
       "submodules": [
@@ -1631,12 +1631,12 @@
       "readme_excerpt": "Refer [here](https://cloud.ibm.com/docs/schematics?topic=schematics-deploy-agent-overview&interface=ui) for more information about the IBM Schematics Agent."
     },
     {
-      "id": "terraform-ibm-modules/redhat-ai-inference/ibm/1.1.2",
+      "id": "terraform-ibm-modules/redhat-ai-inference/ibm/1.1.3",
       "name": "redhat-ai-inference",
       "description": "Creates and configures a Red Hat AI Inference (RHAII) project on IBM Cloud",
       "category": "management",
-      "downloads": 83,
-      "published_at": "2026-12-12T08:35:12.405438Z",
+      "downloads": 109,
+      "published_at": "2026-12-19T02:03:09.045283Z",
       "source_url": "https://github.com/terraform-ibm-modules/terraform-ibm-redhat-ai-inference",
       "submodules": [],
       "readme_excerpt": "Use this module to create and configure a Red Hat AI Inference (RHAII) project on IBM Cloud."
